@@ -1,6 +1,6 @@
 ## Hey there, I'm Readwanur 👋
 
-I'm a Computer Science student, specializing in full-stack web development and UI design. I focus on building clean, minimalist, and highly functional applications.
+I'm a Computer Science student, specializing in full-stack web development and UI design. I focus on building clean, practical, minimalist, and highly functional applications.
 
 **What I'm currently working on:**
 

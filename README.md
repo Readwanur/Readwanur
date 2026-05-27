@@ -15,6 +15,6 @@ I'm a Computer Science student, specializing in full-stack web development and U
 **Let's connect:**
 
 * **Email:** rrumon710@gmail.com
-* **LinkedIn:** [Your LinkedIn Profile]
+* **LinkedIn:** https://www.linkedin.com/in/readwanur-rumon-568499285/
 
 Always learning, always building.

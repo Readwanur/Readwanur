@@ -4,8 +4,7 @@ I'm a Computer Science student, specializing in AI/ML, full-stack web developmen
 
 **What I'm currently working on:**
 
-* **MarkMetrics:** An academic result management system featuring role-based access and custom performance analytics.
-* **Skillswap:** A peer-to-peer teaching and learning platform currently in development.
+* **Learning:** MERN Stack 
 
 **Tools & Tech Stack:**
 
